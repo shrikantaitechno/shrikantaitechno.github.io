@@ -1,0 +1,29 @@
+.dd-import{margin:2.5rem 0;padding:1.5rem;border:1px solid #d9d6cc;border-radius:12px;background:#fff}
+.dd-import h2{font-size:1.6rem;margin:0 0 .4rem}
+.dd-import .dd-iin{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}
+.dd-import textarea{width:100%;min-height:90px;padding:.7rem .85rem;border:1px solid #d6d3cb;border-radius:8px;font:inherit}
+.dd-import .dd-imsg{margin:.8rem 0;font-size:.95rem}
+.dd-import .dd-imsg.bad{color:#b4372c}.dd-import .dd-imsg.ok{color:#1d6b3a}
+.dd-import .dd-itw{overflow-x:auto;margin-top:1rem}
+.dd-import table{border-collapse:collapse;width:100%;min-width:720px;font-size:.92rem}
+.dd-import th{text-align:left;font-size:.8rem;padding:.4rem .5rem;border-bottom:1px solid #d9d6cc}
+.dd-import td{padding:.35rem .4rem;border-bottom:1px solid #eeece6;vertical-align:middle}
+.dd-import td input,.dd-import td select{width:100%;height:38px;padding:0 .5rem;border:1px solid #d6d3cb;border-radius:6px;font:inherit;font-size:.92rem;background:#fff}
+.dd-import tr.bad td input.need{border-color:#b4372c;background:#fbeeec}
+.dd-import tr.dup{opacity:.55}
+.dd-fit{padding:var(--s4) 0 var(--s2);border-top:1px solid var(--line)}
+.dd-fit h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.dd-fit ul{max-width:68ch;padding-left:1.2rem;margin:0}
+.dd-fit li{margin-bottom:.6rem}
+
+.dd-import .dd-sub{font-size:1.05rem;margin:1.3rem 0 .5rem;font-family:var(--sans);font-weight:600;letter-spacing:0}
+.dd-qrow{display:flex;gap:.6rem;flex-wrap:wrap}
+.dd-qrow input{flex:1 1 260px;height:46px;padding:0 .85rem;border:1px solid #d6d3cb;border-radius:8px;font:inherit;font-size:1rem}
+.dd-drop{display:flex;flex-direction:column;gap:.3rem;align-items:center;text-align:center;padding:1.6rem 1rem;border:2px dashed #b9b5aa;border-radius:12px;background:#fbfaf7;cursor:pointer}
+.dd-drop:hover,.dd-drop.on,.dd-drop:focus-visible{border-color:var(--accent);background:#eef2fd}
+.dd-drop span{font-size:.9rem;color:var(--muted);max-width:52ch}
+.dd-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.dd-chip{background:#eef2fd;color:#1f3a94;border-radius:100px;padding:.25rem .8rem;font-size:.88rem;font-weight:600}
+.dd-paste{margin:.8rem 0}.dd-paste summary{cursor:pointer;color:var(--muted)}
+.dd-search{max-width:420px;margin-bottom:var(--s2)}
+.dd-search input{font:inherit;padding:.7rem .8rem;border:1px solid #bdbab1;background:#fff;border-radius:2px;width:100%;min-height:44px}
